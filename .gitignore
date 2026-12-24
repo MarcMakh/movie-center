@@ -1,0 +1,12 @@
+# Your own library, settings and artwork
+/library.json*
+/covers/
+/cache/
+# Builds
+*.exe
+build_out/
+build_tmp/
+*.spec
+__pycache__/
+*.tmp
+*.bak*
